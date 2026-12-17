@@ -81,7 +81,7 @@ const worksData = [
     },
     //PIDシミュレーター
     {
-        image: "",
+        image: "images/works/pid-simulater.jpg",
         title: "PIDシミュレーター",
         description:
             "PID制御のシミュレーションができるサイトを作成しました。PID制御の学習をすることができます。",
@@ -94,7 +94,7 @@ const worksData = [
     },
     //icelab-HP
     {
-        image: "images/works/peace-enginnering.png",
+        image: "images/works/peace-engineering.png",
         title: "計測情報工学研究室HP",
         description:
             "所属している計測情報工学研究室のHPを作成しました。デザインの刷新とCMSの導入に力を入れました。chatgptやclaudeを使用しました。",
