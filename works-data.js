@@ -74,27 +74,34 @@ const worksData = [
     },
     //PCスタンド
     {
-        image: "",
-        title: "PCスタンド",
+        image: "images/works/pcstand.png",
+        title: "キーボードスタンド",
         description:
-            "",
-        links: [
-            {
-                label: "",
-                url: "",
-            },
-        ],
+            "デスクトップPC用キーボードのスタンドを作りました。小さく折りたたむことができます。",
     },
     //PIDシミュレーター
     {
         image: "",
         title: "PIDシミュレーター",
         description:
-            "PID制御のシミュレーションができるサイトを作成しました。",
+            "PID制御のシミュレーションができるサイトを作成しました。PID制御の学習をすることができます。",
         links: [
             {
-                label: "webサイト（開発中）",
+                label: "webサイト",
                 url: "https://kyomasuzuki.github.io/PID-simulator/",
+            },
+        ],
+    },
+    //icelab-HP
+    {
+        image: "images/works/peace-enginnering.png",
+        title: "計測情報工学研究室HP",
+        description:
+            "所属している計測情報工学研究室のHPを作成しました。デザインの刷新とCMSの導入に力を入れました。chatgptやclaudeを使用しました。",
+        links: [
+            {
+                label: "研究室HP",
+                url: "https://ice.iit.tsukuba.ac.jp/"
             },
         ],
     },
